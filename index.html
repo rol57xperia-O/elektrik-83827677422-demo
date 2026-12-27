@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Интегра Про · Монтаж систем безопасности</title>
+<meta name="description" content="Установим камеры, проложим кабель и настроим просмотр со смартфона. Работаем в домах, офисах и на открытых площадках.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Видеонаблюдение и контроль доступа">
+<meta property="og:description" content="Установим камеры, проложим кабель и настроим просмотр со смартфона. Работаем в домах, офисах и на открытых площадках.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%23f07a1f%27/%3E%3C/svg%3E">
+<style>
+:root { --c-canvas: #1c1f23; --c-surface: #272b31; --c-ink: #f0eeea; --c-ink-soft: #a4a8ae; --c-accent: #f07a1f; --c-accent-ink: #1a0f05; --c-accent-deep: #f07a1f; --f-display: "Oswald", "Arial Narrow", system-ui, sans-serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style>
+:root{--c-canvas:#0b192a;--c-surface:#14273e;--c-ink:#f3f8ff;--c-ink-soft:#b7c8dc;--c-accent:#83e1da;--c-accent-deep:#83e1da;--c-accent-ink:#07272e;--f-display:'Segoe UI',Arial,sans-serif;--f-text:'Segoe UI',Arial,sans-serif;--r:15px}
+body{margin:0}.s-prod .s-hero{max-width:1280px;gap:4vw;padding:clamp(22px,4vw,60px) 4vw;align-items:start;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.s-bar__brand i{background:radial-gradient(circle,#0b192a 18%,#83e1da 20% 39%,transparent 42%);border:2px solid #83e1da;border-radius:50%;width:23px;height:23px}
+.s-hero__bg{display:none}.s-hero__text{display:flex;flex-direction:column;align-items:start;min-width:0}
+.s-hero__text h1{font-size:clamp(32px,4.35vw,62px);letter-spacing:-.043em;font-weight:650;line-height:1.04;text-transform:none;text-wrap:balance;margin:0 0 16px}
+.s-hero .s-lead{font-size:clamp(16px,1.36vw,20px);line-height:1.46;margin:0 0 14px;max-width:52ch}
+.s-hero .s-eyebrow{margin:0 0 16px;letter-spacing:.1em;color:var(--c-accent)}
+.s-hero .s-hero__photo{display:block;width:100%;margin:3px 0 0;order:3}
+.s-hero__photo img{aspect-ratio:1280/502;object-fit:cover;border:0}
+.s-hero .s-ticks{display:none}.s-hero .s-rating{margin:10px 0 0;order:4}
+.s-hero__widget{position:static;min-width:0;scroll-margin-top:70px}
+.s-hero .s-widget{padding:clamp(15px,1.75vw,26px);gap:14px;box-shadow:none;background:#14273e;border:1px solid #314963}
+.s-widget .s-widget__title{font-size:24px;line-height:1.1;letter-spacing:-.03em;text-transform:none;margin:0}
+.s-widget .s-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.s-widget .s-chip.s-chip--row{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;line-height:1.3;letter-spacing:0;padding:9px 10px;min-height:0;font:500 14px/1.26 var(--f-text);border-radius:9px;white-space:normal}
+.s-chip.s-chip--row b{font-size:14px;margin:0}.s-chip.s-chip--row span{display:block;white-space:normal}
+.s-widget .s-chip:has(input:checked){background:#83e1da;color:#092636;border-color:#83e1da}.s-chip:has(input:checked) *{color:#092636!important}
+.s-widget .s-bubble{display:none}.s-widget .s-total{padding-top:8px;margin:0}.s-widget .s-total b{font:650 30px/1.1 var(--f-text)}
+.s-widget .s-range label{margin:0 0 3px}.s-widget .s-send .s-btn{min-height:44px;font-size:16px;padding:12px 10px;line-height:1.15;letter-spacing:0;text-transform:none}
+.s-widget .s-range input{margin:0}.s-photos img{object-fit:contain;aspect-ratio:1280/502}
+.s-hero .s-widget legend,.s-widget .s-range label{font-size:12px;line-height:1.25}
+@media(min-width:901px) and (max-height:740px){.s-prod .s-hero{padding-block:18px}.s-hero .s-widget{gap:10px;padding:18px}.s-bar{min-height:54px;padding-block:9px}.s-hero__text h1{font-size:clamp(35px,4vw,54px)}.s-widget .s-chip.s-chip--row{padding-block:7px}.s-hero__photo img{max-height:clamp(158px,32vh,234px)}}
+@media(max-width:900px){.s-prod .s-hero{grid-template-columns:100%;padding:22px max(14px,5vw) 35px;gap:16px}.s-hero__text h1{font-size:clamp(27px,8.35vw,48px);margin-bottom:10px}.s-hero .s-eyebrow{font-size:10px;margin-bottom:10px}.s-hero .s-lead{font-size:15px;margin-bottom:9px}.s-hero .s-rating{font-size:14px}.s-widget .s-chip.s-chip--row{padding:6px;gap:4px;font-size:12px}.s-widget .s-chip.s-chip--row b{font-size:12px}.s-widget .s-chips{gap:4px}.s-hero .s-widget{padding:12px;gap:11px}.s-widget .s-send .s-btn{font-size:14px}.s-dock .s-btn{font-size:13px;letter-spacing:0;padding-inline:5px;text-transform:none}.s-bar__brand{font-size:18px}.s-bar__right .s-btn{font-size:12px;letter-spacing:0;padding-inline:8px}.s-widget .s-widget__title{font-size:21px}}
+</style>
+
+<meta name="robots" content="noindex,nofollow">
+<style>
+@media(max-width:900px){
+.s-prod .s-hero{padding:14px 0 34px;gap:12px}
+.s-hero .s-lead{font-size:14px;line-height:1.32}
+.s-hero .s-rating,.s-prod .s-dock{display:none}
+.s-hero .s-hero__photo{margin:0}.s-hero .s-hero__photo img{max-height:17vh}
+.s-hero .s-widget{gap:9px;padding:12px}
+.s-hero .s-total{padding-top:5px}
+.s-prod .s-bar{min-height:51px;height:53px;padding:6px 4vw}
+.s-widget .s-chip.s-chip--row{font-size:13px}
+}
+.compact{display:none}
+@media(max-width:900px) and (max-height:790px), (max-width:365px){
+.s-widget .s-chips{display:none}
+.compact{display:block;width:100%;border:1px solid #6e8fa6;border-radius:8px;color:var(--c-ink);background:#102236;padding:9px 5px;font:14px var(--f-text)}
+.s-hero .s-hero__photo img{max-height:15vh}
+.s-hero .s-widget{gap:8px}
+.s-widget .s-total b{font-size:24px}
+}
+@media(max-width:900px) and (max-height:650px){
+.s-hero .s-lead,.s-widget .s-widget__title{display:none}
+.s-prod .s-hero{padding-top:10px;gap:8px}
+.s-hero .s-eyebrow{margin-bottom:5px;font-size:9px}
+.s-hero .s-hero__photo img{max-height:16vh}
+.s-widget .s-range label{margin-bottom:0}
+}
+.s-send a:focus-visible,.s-btn:focus-visible,.compact:focus-visible{outline:3px solid white;outline-offset:3px}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+const fields=Array.from(document.querySelectorAll('input[name=work]')),select=document.createElement('select')
+select.setAttribute("aria-label","Место и высота установки")
+select.className="compact"
+fields.forEach((f,i)=>{select.add(new Option(f.dataset.label+" · от "+f.dataset.price+" ₽",i));f.addEventListener("change",()=>{if(f.checked)select.selectedIndex=i})})
+select.onchange=()=>fields[select.selectedIndex].click()
+document.querySelector(".s-chips").after(select)
+})
+</script>
+
+</head>
+<body class="s-prod" id="top" data-wa="" data-tg="Integpro" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Интегра Про</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+78123198475">+7 (812) 319-84-75</a>
+    <a class="s-btn s-btn--sm" href="#widget">Рассчитать</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Санкт-Петербург · Монтаж и настройка</p>
+      <h1>Видеонаблюдение и контроль доступа</h1>
+      <p class="s-lead">Установим камеры, проложим кабель и настроим просмотр со смартфона. Работаем в домах, офисах и на открытых площадках.</p>
+      <ul class="s-ticks"><li>Подберём угол обзора камеры</li><li>Подключим запись видео</li><li>Покажем, как пользоваться системой</li></ul>
+      <p class="s-rating"><b>4,4</b> на Яндекс.Картах · 7 отзывов</p>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Две уличные камеры наблюдения на фоне неба" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-min="0" data-min-note="минимальный заказ" data-per="{&quot;work&quot;:&quot;qty&quot;}" data-message="Здравствуйте! Интересует установка камер. {выбор}. Ориентир за монтаж от {итого}. Можно уточнить смету?" onsubmit="return false">
+      <h2 class="s-widget__title">Монтаж камер</h2>
+      <fieldset><legend>Место и высота установки</legend><div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="work" value="0" data-label="В помещении, ниже 3 м" data-price="2000" checked><span>В помещении<br>ниже 3 м</span><b>от 2 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="1" data-label="В помещении, 3-5 м" data-price="2500"><span>В помещении<br>3-5 м</span><b>от 2 500 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="2" data-label="В помещении, выше 5 м" data-price="3000"><span>В помещении<br>выше 5 м</span><b>от 3 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="3" data-label="На улице, ниже 3 м" data-price="2500"><span>На улице<br>ниже 3 м</span><b>от 2 500 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="4" data-label="На улице, 3-5 м" data-price="3000"><span>На улице<br>3-5 м</span><b>от 3 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="5" data-label="На улице, выше 5 м" data-price="3500"><span>На улице<br>выше 5 м</span><b>от 3 500 ₽</b></label></div></fieldset>
+      <div class="s-range"><label for="f-qty"><span>Количество камер</span><b><output data-s-out="qty">2</output> шт</b></label>
+      <input id="f-qty" type="range" name="qty" min="1" max="12" step="1" value="2" data-price="0" data-label="камер" data-unit="шт" data-say="камер - {v}"></div>
+      <p class="s-total"><span>Монтаж от</span><b data-s-total>-</b></p>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="telegram" href="https://t.me/Integpro">Написать в Telegram</a>
+      </div>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован - вставьте его в чат.</p>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Две уличные камеры наблюдения на фоне неба" decoding="async" fetchpriority="high"></figure>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Что входит в расчёт монтажа камеры</h2></header>
+    <div class="s-incl">
+      <div><h3>Входит</h3><ul><li>Установка камеры</li><li>Настройка изображения</li><li>Регулировка угла обзора</li></ul></div>
+      <div><h3>Отдельно, если нужно</h3><ul><li>Камеры и оборудование для записи</li><li>Прокладка кабеля и расходные материалы</li><li>Удалённый доступ и пусконаладка системы</li></ul></div>
+    </div>
+  </section>
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Сколько стоит монтаж</h2><p>Стартовые цены из прайса компании от 21 декабря. Стоимость оборудования и расходных материалов уточняйте отдельно.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Камеры</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры в помещении, высота менее 3 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры в помещении, высота 3-5 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры в помещении, высота более 5 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры на улице, высота менее 3 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры на улице, высота 3-5 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж камеры на улице, высота более 5 метров<em>установка, настройка и юстировка</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 3 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Запись и доступ к видео</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Сборка и настройка видеорегистратора, до 4-х каналов</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Сборка и настройка видеорегистратора, более 4-х каналов</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Пусконаладка системы видеонаблюдения</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Настройка удаленного доступа</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Сборка и настройка видеосервера</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Контроль доступа</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Установка и программирование контроллера доступа сетевого/автономного<em>за штуку</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Установка электромагнитного/электромеханического замка/электрозащелки<em>за штуку</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Установка доводчика</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Установка автоматики (электропривода) ворот<em>за штуку</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 7 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Установка шлагбаума<em>за штуку</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 12 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Установка накладной/врезной панели домофона/видеодомофона<em>за штуку</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Прокладка кабеля и монтаж</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Протяжка и укладка кабеля, над подвесным потолком</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Протяжка кабеля вдоль стен здания, в гофротрубе</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 140 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Протяжка кабеля вдоль стен здания, в кабель-канале</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 160 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж пластикового кабель-канала</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 50 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж навесного серверного шкафа</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Монтаж распаечной, розеточной коробки</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 150 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Итог зависит от длины кабеля, высоты и условий на объекте.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>От плана до первого кадра</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Задача</h3><p>Опишите объект и участки, которые нужно видеть.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Проект</h3><p>Подберём места установки камер и маршрут кабеля.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Смета</h3><p>Обсудим состав работ, оборудование и условия выезда.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Монтаж</h3><p>Проложим кабель, установим камеры и подключим питание.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">05</span><h3>Настройка</h3><p>Проверим запись и покажем, как смотреть видео.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/cabinet.webp" alt="Коммутация кабелей в шкафу" loading="lazy" decoding="async"><figcaption>Серверные шкафы</figcaption></figure><figure><img class="" src="assets/gate.webp" alt="Шлагбаум на въезде" loading="lazy" decoding="async"><figcaption>Контроль въезда</figcaption></figure><figure><img class="" src="assets/cable.webp" alt="Иллюстрация кабельной сети" loading="lazy" decoding="async"><figcaption>Кабельные сети</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Что ещё можно подключить</h2></header>
+    <ul class="s-promises">
+      <li><h3>Домофон</h3><p>Для квартиры, подъезда или калитки частного дома.</p></li>
+      <li><h3>Ворота и шлагбаумы</h3><p>Управление въездом во двор или на склад.</p></li>
+      <li><h3>Локальная сеть</h3><p>Кабельные трассы и серверные шкафы для офиса.</p></li>
+      <li><h3>Зарядные станции</h3><p>Проектирование и установка на парковке.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,4</span><span class="s-reviews__stars" style="--r: 4.4" aria-label="рейтинг 4,4 из 5"></span><span class="s-reviews__count">7 отзывов</span><a class="s-reviews__all" href="https://yandex.com/maps/org/integra_pro/83827677422/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Ежедневные сводки и еженедельные фотоотчёты давали полный контроль над процессом.»</blockquote><p class="s-reviews__who">Илья Ч. · 1 апреля</p></li>
+      <li><blockquote>«заказывал видеонаблюдение со шлагбаумами, созвонились, согласовали все и сделали.»</blockquote><p class="s-reviews__who">Вячеслав · 28 ноября 2025</p></li>
+      <li><blockquote>«Работы выполнили без задержек, всё настроили и показали, как пользоваться.»</blockquote><p class="s-reviews__who">Ксения Калинина · 13 марта</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Как посчитать камеры внутри и снаружи?</summary><p>Выполните два расчёта и сложите результаты. Для каждого расчёта выберите место установки и высоту.</p></details><details><summary>Что приложить к запросу?</summary><p>Укажите тип объекта, высоту монтажа и количество камер. Если есть схема помещения, добавьте её в диалог.</p></details><details><summary>Можно ли смотреть видео с телефона?</summary><p>Да. Настройку удалённого доступа можно включить в смету.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Расскажите о вашем объекте</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>Масляный пер., 8Т, Санкт-Петербург</dd></div>
+        <div><dt>Часы</dt><dd>Время выезда по договорённости</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+78123198475">+7 (812) 319-84-75</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Рассчитать</a>
+        
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="https://t.me/Integpro">Telegram</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Интегра Про · Санкт-Петербург</p><p>Видеонаблюдение и слаботочные сети</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Рассчитать</a><a class="s-btn s-btn--ghost" href="tel:+78123198475">Позвонить</a></nav>
+<script src="style.js" defer></script>
+</body>
+</html>
